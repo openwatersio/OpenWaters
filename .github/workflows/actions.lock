@@ -16,7 +16,7 @@ workflows:
     '.github/workflows/nightly.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
-        - 'expo/expo-github-action@8.2.1'
+        - 'expo/expo-github-action@9.0.2'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -36,9 +36,9 @@ dependencies:
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
         owner_id: 44036562
         repo_id: 189476904
-    'expo/expo-github-action@8.2.1':
-        ref: '8.2.1'
-        commit: 'sha1-c7b66a9c327a43a8fa7c0158e7f30d6040d2481e'
+    'expo/expo-github-action@9.0.2':
+        ref: '9.0.2'
+        commit: 'sha1-5273c2136bd09c2a341fe3340d3e767ce5a13015'
         owner_id: 12504344
         repo_id: 161909611
     'github/gh-actions-lock@verify/v0.5.1':
